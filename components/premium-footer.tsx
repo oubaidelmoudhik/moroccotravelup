@@ -19,21 +19,25 @@ export function PremiumFooter() {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 mb-12">
           {/* Company Info */}
           <div className="lg:col-span-2">
-            <div className="flex items-center space-x-3 mb-6">
+            <div
+              className="flex items-center space-x-3 mb-6"
+              style={{ maxWidth: "50%" }}
+            >
               <div className="relative">
                 <Image
                   src="/logo.png"
-                  alt="Sahara Elite Logo"
+                  alt="Morocco Travel Up Logo"
                   width={48}
                   height={48}
+                  style={{ width: "100%" }}
                   className="group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
-              <div>
+              {/* <div>
                 <span className="text-3xl font-display font-bold gradient-text">
                   {t("siteName")}
                 </span>
-              </div>
+              </div> */}
             </div>
             <p className="text-gray-300 mb-6 text-lg leading-relaxed max-w-md">
               {t("aboutDesc")}
@@ -166,6 +170,7 @@ export function PremiumFooter() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-amber-400 hover:text-amber-300 transition-colors font-semibold"
+                style={{ color: "#46a078" }}
               >
                 DEV Agency
               </a>

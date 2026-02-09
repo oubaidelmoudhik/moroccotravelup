@@ -1,16 +1,16 @@
-"use client"
+"use client";
 
-import Image from "next/image"
-import Link from "next/link"
-import { ArrowLeft, Users, Award, Globe, Heart } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { Card, CardContent } from "@/components/ui/card"
-import { PremiumHeader } from "@/components/premium-header"
-import { PremiumFooter } from "@/components/premium-footer"
-import { useLanguage } from "@/contexts/language-context"
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowLeft, Users, Award, Globe, Heart } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { PremiumHeader } from "@/components/premium-header";
+import { PremiumFooter } from "@/components/premium-footer";
+import { useLanguage } from "@/contexts/language-context";
 
 export default function AboutPage() {
-  const { t, language } = useLanguage()
+  const { t, language } = useLanguage();
 
   return (
     <main className="min-h-screen">
@@ -25,17 +25,23 @@ export default function AboutPage() {
                 {t("home")}
               </Button>
             </Link>
-            <h1 className="text-4xl md:text-5xl font-display font-bold text-gray-800">{t("aboutUs")}</h1>
+            <h1 className="text-4xl md:text-5xl font-display font-bold text-gray-800">
+              {t("aboutUs")}
+            </h1>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
             <div>
-              <h2 className="text-2xl font-bold text-gray-800 mb-6">{t("aboutUs")}</h2>
-              <p className="text-gray-600 mb-6 text-lg leading-relaxed">{t("aboutDesc")}</p>
+              <h2 className="text-2xl font-bold text-gray-800 mb-6">
+                {t("aboutUs")}
+              </h2>
+              <p className="text-gray-600 mb-6 text-lg leading-relaxed">
+                {t("aboutDesc")}
+              </p>
               <p className="text-gray-600 mb-6 leading-relaxed">
                 {language === "en"
-                  ? "Founded by Said Lamghari, Sahara Elite specializes in creating authentic desert experiences that showcase the beauty and culture of Morocco. Our team of local experts ensures every journey is safe, comfortable, and unforgettable."
-                  : "Fundada por Said Lamghari, Sahara Elite se especializa en crear experiencias auténticas del desierto que muestran la belleza y cultura de Marruecos. Nuestro equipo de expertos locales asegura que cada viaje sea seguro, cómodo e inolvidable."}
+                  ? "Founded by Said Lamghari, Morocco Travel Up specializes in creating authentic desert experiences that showcase the beauty and culture of Morocco. Our team of local experts ensures every journey is safe, comfortable, and unforgettable."
+                  : "Fundada por Said Lamghari, Morocco Travel Up se especializa en crear experiencias auténticas del desierto que muestran la belleza y cultura de Marruecos. Nuestro equipo de expertos locales asegura que cada viaje sea seguro, cómodo e inolvidable."}
               </p>
               <p className="text-gray-600 leading-relaxed">
                 {language === "en"
@@ -44,7 +50,12 @@ export default function AboutPage() {
               </p>
             </div>
             <div className="relative h-96 rounded-lg overflow-hidden">
-              <Image src="/images/camel-group.webp" alt="About Sahara Elite" fill className="object-cover" />
+              <Image
+                src="/images/camel-group.webp"
+                alt="About Morocco Travel Up"
+                fill
+                className="object-cover"
+              />
             </div>
           </div>
 
@@ -52,7 +63,9 @@ export default function AboutPage() {
             <Card className="text-center">
               <CardContent className="p-6">
                 <Users className="h-12 w-12 text-orange-600 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{t("smallGroups")}</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-2">
+                  {t("smallGroups")}
+                </h3>
                 <p className="text-gray-600">{t("smallGroupsDesc")}</p>
               </CardContent>
             </Card>
@@ -60,7 +73,9 @@ export default function AboutPage() {
             <Card className="text-center">
               <CardContent className="p-6">
                 <Award className="h-12 w-12 text-orange-600 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{t("expertGuides")}</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-2">
+                  {t("expertGuides")}
+                </h3>
                 <p className="text-gray-600">{t("expertGuidesDesc")}</p>
               </CardContent>
             </Card>
@@ -68,7 +83,9 @@ export default function AboutPage() {
             <Card className="text-center">
               <CardContent className="p-6">
                 <Globe className="h-12 w-12 text-orange-600 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{t("globalReach")}</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-2">
+                  {t("globalReach")}
+                </h3>
                 <p className="text-gray-600">{t("globalReachDesc")}</p>
               </CardContent>
             </Card>
@@ -76,14 +93,18 @@ export default function AboutPage() {
             <Card className="text-center">
               <CardContent className="p-6">
                 <Heart className="h-12 w-12 text-orange-600 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{t("authenticExperiences")}</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mb-2">
+                  {t("authenticExperiences")}
+                </h3>
                 <p className="text-gray-600">{t("authenticExperiencesDesc")}</p>
               </CardContent>
             </Card>
           </div>
 
           <div className="text-center">
-            <h2 className="text-2xl font-bold text-gray-800 mb-6">{t("readyForAdventure")}</h2>
+            <h2 className="text-2xl font-bold text-gray-800 mb-6">
+              {t("readyForAdventure")}
+            </h2>
             <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
               {language === "en"
                 ? "Join us for an unforgettable journey through Morocco's most spectacular landscapes. Contact us today to start planning your desert adventure."
@@ -91,7 +112,9 @@ export default function AboutPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/tours">
-                <Button className="bg-orange-600 hover:bg-orange-700">{t("viewOurTours")}</Button>
+                <Button className="bg-orange-600 hover:bg-orange-700">
+                  {t("viewOurTours")}
+                </Button>
               </Link>
               <Link href="/contact">
                 <Button variant="outline">{t("contactUs")}</Button>
@@ -103,5 +126,5 @@ export default function AboutPage() {
 
       <PremiumFooter />
     </main>
-  )
+  );
 }

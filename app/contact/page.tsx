@@ -1,22 +1,29 @@
-"use client"
+"use client";
 
-import type React from "react"
+import type React from "react";
 
-import { useState } from "react"
-import Link from "next/link"
-import { ArrowLeft, Phone, Mail, MapPin, Clock, MessageCircle } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
-import { PremiumHeader } from "@/components/premium-header"
-import { PremiumFooter } from "@/components/premium-footer"
-import { useLanguage } from "@/contexts/language-context"
-import { tours } from "@/lib/tours-data"
-import { campingExperiences } from "@/lib/camping-data"
+import { useState } from "react";
+import Link from "next/link";
+import {
+  ArrowLeft,
+  Phone,
+  Mail,
+  MapPin,
+  Clock,
+  MessageCircle,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { PremiumHeader } from "@/components/premium-header";
+import { PremiumFooter } from "@/components/premium-footer";
+import { useLanguage } from "@/contexts/language-context";
+import { tours } from "@/lib/tours-data";
+import { campingExperiences } from "@/lib/camping-data";
 
 export default function ContactPage() {
-  const { t, language } = useLanguage()
+  const { t, language } = useLanguage();
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -24,18 +31,22 @@ export default function ContactPage() {
     phone: "",
     tourInterest: "",
     message: "",
-  })
+  });
 
-  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
-    const { name, value } = e.target
+  const handleInputChange = (
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >
+  ) => {
+    const { name, value } = e.target;
     setFormData((prev) => ({
       ...prev,
       [name]: value,
-    }))
-  }
+    }));
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
+    e.preventDefault();
 
     // Create WhatsApp message
     const message = `
@@ -50,14 +61,14 @@ export default function ContactPage() {
 ${formData.message}
 
 ---
-Sent from Sahara Elite website
-    `.trim()
+Sent from Morocco Travel Up website
+    `.trim();
 
-    const encodedMessage = encodeURIComponent(message)
-    const whatsappUrl = `https://wa.me/212668676975?text=${encodedMessage}`
+    const encodedMessage = encodeURIComponent(message);
+    const whatsappUrl = `https://wa.me/212668676975?text=${encodedMessage}`;
 
-    window.open(whatsappUrl, "_blank")
-  }
+    window.open(whatsappUrl, "_blank");
+  };
 
   return (
     <main className="min-h-screen">
@@ -72,13 +83,17 @@ Sent from Sahara Elite website
                 {t("home")}
               </Button>
             </Link>
-            <h1 className="text-4xl md:text-5xl font-display font-bold text-gray-800">{t("contactUs")}</h1>
+            <h1 className="text-4xl md:text-5xl font-display font-bold text-gray-800">
+              {t("contactUs")}
+            </h1>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Information */}
             <div>
-              <h2 className="text-2xl font-bold text-gray-800 mb-6">{t("getInTouch")}</h2>
+              <h2 className="text-2xl font-bold text-gray-800 mb-6">
+                {t("getInTouch")}
+              </h2>
               <p className="text-gray-600 mb-8 text-lg">
                 {language === "en"
                   ? "Ready to embark on your Moroccan adventure? Contact us today and let us help you plan the perfect desert experience."
@@ -91,8 +106,13 @@ Sent from Sahara Elite website
                     <div className="flex items-center gap-4">
                       <Phone className="h-6 w-6 text-orange-600" />
                       <div>
-                        <h3 className="font-semibold text-gray-800">{t("phone")}</h3>
-                        <a href="tel:0668676975" className="text-orange-600 hover:text-orange-700">
+                        <h3 className="font-semibold text-gray-800">
+                          {t("phone")}
+                        </h3>
+                        <a
+                          href="tel:0668676975"
+                          className="text-orange-600 hover:text-orange-700"
+                        >
                           0668676975
                         </a>
                       </div>
@@ -105,8 +125,13 @@ Sent from Sahara Elite website
                     <div className="flex items-center gap-4">
                       <Mail className="h-6 w-6 text-orange-600" />
                       <div>
-                        <h3 className="font-semibold text-gray-800">{t("email")}</h3>
-                        <a href="mailto:otouh1209@gmail.com" className="text-orange-600 hover:text-orange-700">
+                        <h3 className="font-semibold text-gray-800">
+                          {t("email")}
+                        </h3>
+                        <a
+                          href="mailto:otouh1209@gmail.com"
+                          className="text-orange-600 hover:text-orange-700"
+                        >
                           otouh1209@gmail.com
                         </a>
                       </div>
@@ -119,7 +144,9 @@ Sent from Sahara Elite website
                     <div className="flex items-center gap-4">
                       <MessageCircle className="h-6 w-6 text-orange-600" />
                       <div>
-                        <h3 className="font-semibold text-gray-800">WhatsApp</h3>
+                        <h3 className="font-semibold text-gray-800">
+                          WhatsApp
+                        </h3>
                         <a
                           href="https://wa.me/212668676975"
                           target="_blank"
@@ -138,7 +165,9 @@ Sent from Sahara Elite website
                     <div className="flex items-center gap-4">
                       <MapPin className="h-6 w-6 text-orange-600" />
                       <div>
-                        <h3 className="font-semibold text-gray-800">{language === "en" ? "Location" : "Ubicación"}</h3>
+                        <h3 className="font-semibold text-gray-800">
+                          {language === "en" ? "Location" : "Ubicación"}
+                        </h3>
                         <p className="text-gray-600">Morocco</p>
                       </div>
                     </div>
@@ -150,7 +179,9 @@ Sent from Sahara Elite website
                     <div className="flex items-center gap-4">
                       <Clock className="h-6 w-6 text-orange-600" />
                       <div>
-                        <h3 className="font-semibold text-gray-800">{t("workingHours")}</h3>
+                        <h3 className="font-semibold text-gray-800">
+                          {t("workingHours")}
+                        </h3>
                         <p className="text-gray-600">{t("available247Full")}</p>
                       </div>
                     </div>
@@ -169,29 +200,39 @@ Sent from Sahara Elite website
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">{t("firstName")}</label>
+                        <label className="block text-sm font-medium text-gray-700 mb-2">
+                          {t("firstName")}
+                        </label>
                         <Input
                           name="firstName"
                           value={formData.firstName}
                           onChange={handleInputChange}
-                          placeholder={language === "en" ? "Your first name" : "Tu nombre"}
+                          placeholder={
+                            language === "en" ? "Your first name" : "Tu nombre"
+                          }
                           required
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">{t("lastName")}</label>
+                        <label className="block text-sm font-medium text-gray-700 mb-2">
+                          {t("lastName")}
+                        </label>
                         <Input
                           name="lastName"
                           value={formData.lastName}
                           onChange={handleInputChange}
-                          placeholder={language === "en" ? "Your last name" : "Tu apellido"}
+                          placeholder={
+                            language === "en" ? "Your last name" : "Tu apellido"
+                          }
                           required
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-2">{t("email")}</label>
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
+                        {t("email")}
+                      </label>
                       <Input
                         type="email"
                         name="email"
@@ -203,18 +244,26 @@ Sent from Sahara Elite website
                     </div>
 
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-2">{t("phone")}</label>
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
+                        {t("phone")}
+                      </label>
                       <Input
                         type="tel"
                         name="phone"
                         value={formData.phone}
                         onChange={handleInputChange}
-                        placeholder={language === "en" ? "Your phone number" : "Tu número de teléfono"}
+                        placeholder={
+                          language === "en"
+                            ? "Your phone number"
+                            : "Tu número de teléfono"
+                        }
                       />
                     </div>
 
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-2">{t("tourInterest")}</label>
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
+                        {t("tourInterest")}
+                      </label>
                       <select
                         name="tourInterest"
                         value={formData.tourInterest}
@@ -237,13 +286,17 @@ Sent from Sahara Elite website
                           ))}
                         </optgroup>
                         <option value="custom">
-                          {language === "en" ? "Custom Tour/Camping" : "Tour/Acampada Personalizada"}
+                          {language === "en"
+                            ? "Custom Tour/Camping"
+                            : "Tour/Acampada Personalizada"}
                         </option>
                       </select>
                     </div>
 
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-2">{t("message")}</label>
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
+                        {t("message")}
+                      </label>
                       <Textarea
                         name="message"
                         value={formData.message}
@@ -258,7 +311,10 @@ Sent from Sahara Elite website
                       />
                     </div>
 
-                    <Button type="submit" className="w-full bg-orange-600 hover:bg-orange-700">
+                    <Button
+                      type="submit"
+                      className="w-full bg-orange-600 hover:bg-orange-700"
+                    >
                       {t("sendMessage")}
                     </Button>
                   </form>
@@ -271,5 +327,5 @@ Sent from Sahara Elite website
 
       <PremiumFooter />
     </main>
-  )
+  );
 }
