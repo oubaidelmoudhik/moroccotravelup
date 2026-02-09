@@ -1,7 +1,7 @@
 export const translations = {
   en: {
     // Site branding
-    siteName: "Sahara Elite",
+    siteName: "Morocco Travel Up",
     siteTagline: "Luxury Desert Experiences",
 
     // Navigation
@@ -13,7 +13,8 @@ export const translations = {
 
     // Hero section
     heroTitle: "Discover the Magic of Morocco",
-    heroSubtitle: "Experience authentic desert adventures with luxury accommodations and expert local guides",
+    heroSubtitle:
+      "Experience authentic desert adventures with luxury accommodations and expert local guides",
     heroDescription:
       "Immerse yourself in authentic Moroccan culture with our carefully curated luxury accommodations and unforgettable desert adventures. Available 24/7 for your perfect journey.",
     findYourTour: "Find Your Perfect Adventure",
@@ -39,24 +40,31 @@ export const translations = {
     // Hero Cards
     desertLuxury: "Desert Luxury",
     premiumCamps: "Premium Camps",
-    desertLuxuryDesc: "Experience authentic Berber culture in luxury desert camps with modern amenities.",
+    desertLuxuryDesc:
+      "Experience authentic Berber culture in luxury desert camps with modern amenities.",
     toursInfo: "Tours Info",
     expertGuides: "Expert Guides",
-    toursInfoDesc: "Professional guided tours with local expertise and cultural immersion.",
+    toursInfoDesc:
+      "Professional guided tours with local expertise and cultural immersion.",
 
     // Services
     ourServices: "Our Services",
-    servicesDescription: "Premium experiences crafted for the discerning traveler",
+    servicesDescription:
+      "Premium experiences crafted for the discerning traveler",
     luxuryHotels: "Luxury Hotels",
-    luxuryHotelsDesc: "Stay in Morocco's finest accommodations with world-class amenities",
+    luxuryHotelsDesc:
+      "Stay in Morocco's finest accommodations with world-class amenities",
     desertCamps: "Desert Camps",
-    desertCampsDesc: "Experience authentic Berber culture in luxury desert camps",
+    desertCampsDesc:
+      "Experience authentic Berber culture in luxury desert camps",
     desertTours: "Desert Tours",
-    desertToursDesc: "Guided adventures through Morocco's most spectacular landscapes",
+    desertToursDesc:
+      "Guided adventures through Morocco's most spectacular landscapes",
 
     // Tours
     popularTours: "Popular Tours",
-    toursDescription: "Handpicked journeys through Morocco's most enchanting destinations",
+    toursDescription:
+      "Handpicked journeys through Morocco's most enchanting destinations",
     viewAllTours: "View All Tours",
     viewDetails: "View Details",
     bookTour: "Book Tour",
@@ -73,7 +81,8 @@ export const translations = {
     bookCamping: "Book Camping",
     viewAllCamping: "View All Camping",
     customCamping: "Custom Camping",
-    customCampingDesc: "Create your own unique camping experience tailored to your preferences",
+    customCampingDesc:
+      "Create your own unique camping experience tailored to your preferences",
 
     // Tour details
     itinerary: "Itinerary",
@@ -115,7 +124,8 @@ export const translations = {
 
     // About
     aboutUs: "About Us",
-    aboutDesc: "We are passionate about sharing the beauty and culture of Morocco through authentic desert experiences",
+    aboutDesc:
+      "We are passionate about sharing the beauty and culture of Morocco through authentic desert experiences",
     smallGroups: "Small Groups",
     smallGroupsDesc: "Small groups for personalized attention",
     expertGuidesDesc: "Local experts with deep cultural knowledge",
@@ -141,7 +151,8 @@ export const translations = {
 
     // Custom
     customTours: "Custom Tours",
-    customToursDesc: "Design your perfect Moroccan adventure with our custom tour planning service",
+    customToursDesc:
+      "Design your perfect Moroccan adventure with our custom tour planning service",
     requestCustom: "Request Custom",
 
     // Pricing
@@ -156,7 +167,7 @@ export const translations = {
   },
   es: {
     // Site branding
-    siteName: "Sahara Elite",
+    siteName: "Morocco Travel Up",
     siteTagline: "Experiencias de Lujo en el Desierto",
 
     // Navigation
@@ -168,7 +179,8 @@ export const translations = {
 
     // Hero section
     heroTitle: "Descubre la Magia de Marruecos",
-    heroSubtitle: "Vive aventuras auténticas en el desierto con alojamientos de lujo y guías locales expertos",
+    heroSubtitle:
+      "Vive aventuras auténticas en el desierto con alojamientos de lujo y guías locales expertos",
     heroDescription:
       "Sumérgete en la auténtica cultura marroquí con nuestros alojamientos de lujo cuidadosamente seleccionados y aventuras inolvidables en el desierto. Disponible 24/7 para tu viaje perfecto.",
     findYourTour: "Encuentra Tu Aventura Perfecta",
@@ -198,21 +210,27 @@ export const translations = {
       "Experimenta la auténtica cultura bereber en campamentos de lujo del desierto con comodidades modernas.",
     toursInfo: "Información de Tours",
     expertGuides: "Guías Expertos",
-    toursInfoDesc: "Tours guiados profesionales con experiencia local e inmersión cultural.",
+    toursInfoDesc:
+      "Tours guiados profesionales con experiencia local e inmersión cultural.",
 
     // Services
     ourServices: "Nuestros Servicios",
-    servicesDescription: "Experiencias premium diseñadas para el viajero exigente",
+    servicesDescription:
+      "Experiencias premium diseñadas para el viajero exigente",
     luxuryHotels: "Hoteles de Lujo",
-    luxuryHotelsDesc: "Alójate en los mejores hoteles de Marruecos con servicios de clase mundial",
+    luxuryHotelsDesc:
+      "Alójate en los mejores hoteles de Marruecos con servicios de clase mundial",
     desertCamps: "Campamentos del Desierto",
-    desertCampsDesc: "Experimenta la auténtica cultura bereber en campamentos de lujo",
+    desertCampsDesc:
+      "Experimenta la auténtica cultura bereber en campamentos de lujo",
     desertTours: "Tours del Desierto",
-    desertToursDesc: "Aventuras guiadas por los paisajes más espectaculares de Marruecos",
+    desertToursDesc:
+      "Aventuras guiadas por los paisajes más espectaculares de Marruecos",
 
     // Tours
     popularTours: "Tours Populares",
-    toursDescription: "Viajes seleccionados por los destinos más encantadores de Marruecos",
+    toursDescription:
+      "Viajes seleccionados por los destinos más encantadores de Marruecos",
     viewAllTours: "Ver Todos los Tours",
     viewDetails: "Ver Detalles",
     bookTour: "Reservar Tour",
@@ -229,7 +247,8 @@ export const translations = {
     bookCamping: "Reservar",
     viewAllCamping: "Ver Toda la Acampada",
     customCamping: "Acampada Personalizada",
-    customCampingDesc: "Crea tu propia experiencia única de acampada adaptada a tus preferencias",
+    customCampingDesc:
+      "Crea tu propia experiencia única de acampada adaptada a tus preferencias",
 
     // Tour details
     itinerary: "Itinerario",
@@ -260,7 +279,8 @@ export const translations = {
     phone: "Teléfono",
     email: "Correo",
     workingHours: "Horarios de Trabajo",
-    available247Full: "Disponible las 24 horas del día, los 7 días de la semana",
+    available247Full:
+      "Disponible las 24 horas del día, los 7 días de la semana",
     sendUsMessage: "Envíanos un Mensaje",
     firstName: "Nombre",
     lastName: "Apellido",
@@ -279,7 +299,8 @@ export const translations = {
     globalReach: "Alcance Global",
     globalReachDesc: "Sirviendo a viajeros de todo el mundo",
     authenticExperiences: "Experiencias Auténticas",
-    authenticExperiencesDesc: "Inmersión cultural genuina y tradiciones locales",
+    authenticExperiencesDesc:
+      "Inmersión cultural genuina y tradiciones locales",
     readyForAdventure: "¿Listo para tu Aventura?",
     viewOurTours: "Ver Nuestros Tours",
 
@@ -312,7 +333,7 @@ export const translations = {
     groupExperience: "Experiencia Grupal",
     picnicLunch: "Almuerzo Picnic",
   },
-}
+};
 
-export type Language = keyof typeof translations
-export type TranslationKey = keyof typeof translations.en
+export type Language = keyof typeof translations;
+export type TranslationKey = keyof typeof translations.en;

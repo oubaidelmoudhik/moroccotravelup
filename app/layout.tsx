@@ -16,6 +16,7 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://saharaelite.com"),
   title: "Sahara Elite - Premium Desert Tours & Luxury Camping Experiences in Morocco",
   description:
     "Experience the magic of Morocco with Sahara Elite's premium desert tours, luxury camps, and authentic adventures through the Sahara. Expert guides, small groups, 24/7 support.",

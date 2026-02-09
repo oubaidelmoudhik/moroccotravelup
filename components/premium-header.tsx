@@ -1,52 +1,63 @@
-"use client"
+"use client";
 
-import { useState, useEffect } from "react"
-import Link from "next/link"
-import Image from "next/image"
-import { Menu, X, Globe } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { LanguageSwitcher } from "./language-switcher"
-import { useLanguage } from "@/contexts/language-context"
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { Menu, X, Globe } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { LanguageSwitcher } from "./language-switcher";
+import { useLanguage } from "@/contexts/language-context";
 
 export function PremiumHeader() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
-  const [isScrolled, setIsScrolled] = useState(false)
-  const { t } = useLanguage()
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const { t } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20)
-    }
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+      setIsScrolled(window.scrollY > 20);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const handleBookNow = () => {
-    window.open("https://wa.me/212668676975", "_blank")
-  }
+    window.open("https://wa.me/212668676975", "_blank");
+  };
 
   return (
     <header
       className={`fixed top-0 w-full z-50 transition-all duration-500 ${
-        isScrolled ? "bg-white/95 backdrop-blur-md shadow-xl border-b border-white/20" : "bg-transparent"
+        isScrolled
+          ? "bg-white/95 backdrop-blur-md shadow-xl border-b border-white/20"
+          : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between h-16 md:h-20">
-          <Link href="/" className="flex items-center space-x-2 md:space-x-3 group">
+          <Link
+            href="/"
+            className="flex items-center space-x-2 md:space-x-3 group"
+            style={{ maxWidth: "25%" }}
+          >
             <div className="relative">
               <Image
                 src="/logo.png"
-                alt="Sahara Elite Logo"
+                alt="Morocco Travel Up"
                 width={40}
                 height={40}
-                className="md:w-12 md:h-12 group-hover:scale-105 transition-transform duration-300"
+                style={{ width: "100%" }}
+                className="group-hover:scale-105 transition-transform duration-300"
               />
             </div>
-            <div className="hidden sm:block">
-              <div className="text-lg md:text-2xl font-display font-bold gradient-text">{t("siteName")}</div>
-              <div className="text-xs text-gray-600 font-medium hidden md:block">{t("siteTagline")}</div>
-            </div>
+            {/* <div className="hidden sm:block">
+              <div className="text-lg md:text-2xl font-display font-bold gradient-text">
+                {t("siteName")}
+              </div>
+              <div className="text-xs text-gray-600 font-medium hidden md:block">
+                {t("siteTagline")}
+              </div>
+            </div> */}
           </Link>
 
           {/* Desktop Navigation */}
@@ -54,7 +65,9 @@ export function PremiumHeader() {
             <Link
               href="/"
               className={`font-medium transition-all duration-300 relative group text-sm xl:text-base ${
-                isScrolled ? "text-gray-700 hover:text-amber-600" : "text-white hover:text-amber-300"
+                isScrolled
+                  ? "text-gray-700 hover:text-amber-600"
+                  : "text-white hover:text-amber-300"
               }`}
             >
               {t("home")}
@@ -63,7 +76,9 @@ export function PremiumHeader() {
             <Link
               href="/tours"
               className={`font-medium transition-all duration-300 relative group text-sm xl:text-base ${
-                isScrolled ? "text-gray-700 hover:text-amber-600" : "text-white hover:text-amber-300"
+                isScrolled
+                  ? "text-gray-700 hover:text-amber-600"
+                  : "text-white hover:text-amber-300"
               }`}
             >
               {t("tours")}
@@ -72,7 +87,9 @@ export function PremiumHeader() {
             <Link
               href="/camping"
               className={`font-medium transition-all duration-300 relative group text-sm xl:text-base ${
-                isScrolled ? "text-gray-700 hover:text-amber-600" : "text-white hover:text-amber-300"
+                isScrolled
+                  ? "text-gray-700 hover:text-amber-600"
+                  : "text-white hover:text-amber-300"
               }`}
             >
               {t("camping")}
@@ -81,7 +98,9 @@ export function PremiumHeader() {
             <Link
               href="/about"
               className={`font-medium transition-all duration-300 relative group text-sm xl:text-base ${
-                isScrolled ? "text-gray-700 hover:text-amber-600" : "text-white hover:text-amber-300"
+                isScrolled
+                  ? "text-gray-700 hover:text-amber-600"
+                  : "text-white hover:text-amber-300"
               }`}
             >
               {t("about")}
@@ -90,7 +109,9 @@ export function PremiumHeader() {
             <Link
               href="/contact"
               className={`font-medium transition-all duration-300 relative group text-sm xl:text-base ${
-                isScrolled ? "text-gray-700 hover:text-amber-600" : "text-white hover:text-amber-300"
+                isScrolled
+                  ? "text-gray-700 hover:text-amber-600"
+                  : "text-white hover:text-amber-300"
               }`}
             >
               {t("contact")}
@@ -118,9 +139,17 @@ export function PremiumHeader() {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             {isMenuOpen ? (
-              <X className={`h-5 w-5 md:h-6 md:w-6 ${isScrolled ? "text-gray-700" : "text-white"}`} />
+              <X
+                className={`h-5 w-5 md:h-6 md:w-6 ${
+                  isScrolled ? "text-gray-700" : "text-white"
+                }`}
+              />
             ) : (
-              <Menu className={`h-5 w-5 md:h-6 md:w-6 ${isScrolled ? "text-gray-700" : "text-white"}`} />
+              <Menu
+                className={`h-5 w-5 md:h-6 md:w-6 ${
+                  isScrolled ? "text-gray-700" : "text-white"
+                }`}
+              />
             )}
           </button>
         </div>
@@ -181,5 +210,5 @@ export function PremiumHeader() {
         )}
       </div>
     </header>
-  )
+  );
 }
