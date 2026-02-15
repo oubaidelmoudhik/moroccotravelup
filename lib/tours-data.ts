@@ -1,39 +1,39 @@
 export interface Tour {
-  id: string
+  id: string;
   name: {
-    en: string
-    es: string
-  }
-  duration: string
-  image: string
-  gallery: string[]
+    en: string;
+    es: string;
+  };
+  duration: string;
+  image: string;
+  gallery: string[];
   overview: {
-    en: string
-    es: string
-  }
+    en: string;
+    es: string;
+  };
   included: {
-    en: string[]
-    es: string[]
-  }
+    en: string[];
+    es: string[];
+  };
   notIncluded: {
-    en: string[]
-    es: string[]
-  }
+    en: string[];
+    es: string[];
+  };
   itinerary: {
-    day: number
+    day: number;
     title: {
-      en: string
-      es: string
-    }
+      en: string;
+      es: string;
+    };
     description: {
-      en: string
-      es: string
-    }
-  }[]
+      en: string;
+      es: string;
+    };
+  }[];
   highlights: {
-    en: string[]
-    es: string[]
-  }
+    en: string[];
+    es: string[];
+  };
 }
 
 export const tours: Tour[] = [
@@ -50,6 +50,9 @@ export const tours: Tour[] = [
       "/images/gallery/luxury-hotel-room.jpeg",
       "/images/gallery/desert-sunset-camel.jpeg",
       "/images/gallery/desert-camp-lanterns.jpeg",
+      "/images/gallery/desert-night.jpeg",
+      "/images/gallery/desert-night-1.jpeg",
+      "/images/gallery/desert-night-2.jpeg",
     ],
     overview: {
       en: "Join a small group tour from Marrakech to Fes and experience the authentic Moroccan desert on a 3-day adventure filled with breathtaking landscapes and cultural highlights.",
@@ -74,8 +77,16 @@ export const tours: Tour[] = [
       ],
     },
     notIncluded: {
-      en: ["Drinks and lunches", "Entrance fees to historical sites", "Tips and personal expenses"],
-      es: ["Bebidas y almuerzos", "Tarifas de entrada a sitios históricos", "Propinas y gastos personales"],
+      en: [
+        "Drinks and lunches",
+        "Entrance fees to historical sites",
+        "Tips and personal expenses",
+      ],
+      es: [
+        "Bebidas y almuerzos",
+        "Tarifas de entrada a sitios históricos",
+        "Propinas y gastos personales",
+      ],
     },
     itinerary: [
       {
@@ -140,6 +151,11 @@ export const tours: Tour[] = [
       "/images/gallery/moroccan-terrace-sunset.jpeg",
       "/images/gallery/desert-tents-sunset.jpeg",
       "/images/gallery/luxury-desert-camp.jpeg",
+      "/images/gallery/desert-camp-lanterns.jpeg",
+      "/images/gallery/desert-camp-night.jpeg",
+      "/images/gallery/camel-ride-4.jpeg",
+      "/images/gallery/camel-ride-2.jpeg",
+      "/images/gallery/camel-ride-3.jpeg",
     ],
     overview: {
       en: "Join a small-group, 3‑day adventure from Fes to Marrakech, traversing the majestic Erg Chebbi desert. Enjoy comfort, culture, and adventure on this unforgettable journey.",
@@ -162,8 +178,16 @@ export const tours: Tour[] = [
       ],
     },
     notIncluded: {
-      en: ["Lunches and beverages", "Entrance fees to attractions", "Tips and personal expenses"],
-      es: ["Almuerzos y bebidas", "Tarifas de entrada a atracciones", "Propinas y gastos personales"],
+      en: [
+        "Lunches and beverages",
+        "Entrance fees to attractions",
+        "Tips and personal expenses",
+      ],
+      es: [
+        "Almuerzos y bebidas",
+        "Tarifas de entrada a atracciones",
+        "Propinas y gastos personales",
+      ],
     },
     itinerary: [
       {
@@ -229,6 +253,11 @@ export const tours: Tour[] = [
       "/images/gallery/desert-camp-night.jpeg",
       "/images/gallery/geodesic-tent-night.jpeg",
       "/images/gallery/geodesic-tent-luxury.jpeg",
+      "/images/gallery/geodesic-tent-stars.jpeg",
+      "/images/gallery/luxury-tent.jpeg",
+      "/images/gallery/tent-inside.jpeg",
+      "/images/gallery/tent-inside-2.jpeg",
+      "/images/gallery/traditional-vibes.jpeg",
     ],
     overview: {
       en: "Experience the magic of the Moroccan desert on a small-group, 3‑day adventure from Marrakech to Merzouga (Erg Chebbi), including nights under the stars and unforgettable cultural immersion.",
@@ -253,8 +282,16 @@ export const tours: Tour[] = [
       ],
     },
     notIncluded: {
-      en: ["Lunches and drinks", "Entrance fees to attractions", "Tips and personal expenses"],
-      es: ["Almuerzos y bebidas", "Tarifas de entrada a atracciones", "Propinas y gastos personales"],
+      en: [
+        "Lunches and drinks",
+        "Entrance fees to attractions",
+        "Tips and personal expenses",
+      ],
+      es: [
+        "Almuerzos y bebidas",
+        "Tarifas de entrada a atracciones",
+        "Propinas y gastos personales",
+      ],
     },
     itinerary: [
       {
@@ -350,8 +387,16 @@ export const tours: Tour[] = [
       ],
     },
     notIncluded: {
-      en: ["Lunches and beverages", "Entrance fees to monuments or sites", "Tips and personal expenses"],
-      es: ["Almuerzos y bebidas", "Tarifas de entrada a monumentos o sitios", "Propinas y gastos personales"],
+      en: [
+        "Lunches and beverages",
+        "Entrance fees to monuments or sites",
+        "Tips and personal expenses",
+      ],
+      es: [
+        "Almuerzos y bebidas",
+        "Tarifas de entrada a monumentos o sitios",
+        "Propinas y gastos personales",
+      ],
     },
     itinerary: [
       {
@@ -427,6 +472,9 @@ export const tours: Tour[] = [
       "/images/gallery/desert-camp-lanterns.jpeg",
       "/images/gallery/luxury-desert-camp.jpeg",
       "/images/gallery/desert-tents-sunset.jpeg",
+      "/images/gallery/luxury-camp.jpeg",
+      "/images/gallery/luxury-camp-2.jpeg",
+      "/images/gallery/luxury-tent.jpeg",
     ],
     overview: {
       en: "Experience the ultimate romantic evening in the Sahara Desert with a private candlelit dinner surrounded by hundreds of flickering candles and twinkling lights under a blanket of stars.",
@@ -524,6 +572,11 @@ export const tours: Tour[] = [
       "/images/gallery/orange-dunes.jpeg",
       "/images/gallery/group-on-dune.jpeg",
       "/images/gallery/camel-caravan-celebration.jpeg",
+      "/images/gallery/desert-picnic-2.jpeg",
+      "/images/gallery/camel-ride-2.jpeg",
+      "/images/gallery/camel-ride-3.jpeg",
+      "/images/gallery/camel-ride-4.jpeg",
+      "/images/gallery/camel-ride-desert.jpeg",
     ],
     overview: {
       en: "Enjoy a delightful picnic lunch in the heart of the Sahara Desert, surrounded by golden dunes and endless horizons. Perfect for families, friends, and small groups seeking an authentic desert dining experience.",
@@ -610,4 +663,4 @@ export const tours: Tour[] = [
       ],
     },
   },
-]
+];

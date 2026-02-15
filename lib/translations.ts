@@ -137,7 +137,7 @@ export const translations = {
     viewOurTours: "View Our Tours",
 
     // Footer
-    builtBy: "Built by",
+    builtBy: "Powered by",
 
     // Stats
     adventureSeekers: "Adventure Seekers",
